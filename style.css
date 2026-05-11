@@ -1,0 +1,124 @@
+body{
+    background: url(image.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.name{
+    text-align: center;
+    background: transparent;
+    font-size: 20px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 5px 6px 7px;
+    transition: 0.3s;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    backdrop-filter: blur(25px);
+    color: white;
+}
+
+.profile-pic{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+.name:hover{
+    transform: translateY(-10px);
+    background: rgb(209, 199, 199);
+}
+.main h1{
+    margin-left: 40px;
+}
+.main{
+    margin-left: 30px;
+    background:transparent;
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-right: 500px;
+    margin-left: 400px;
+    transition: 0.3s;
+    font-size: 17px;
+    box-shadow: 5px 3px 6px;
+    cursor: pointer;
+    backdrop-filter: blur(25px);
+    color: white;
+    
+}
+.main:hover{
+    transform: translateY(-10px);
+    background: rgb(209,199,199);
+}
+
+.mine{
+    margin-left: 30px;
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-right: 400px;
+    margin-left: 400px;
+    transition: 0.3s;
+    font-size: 17px;
+    box-shadow: 5px 3px 6px;
+    cursor: pointer;
+    background: transparent;
+    backdrop-filter: blur(25px);
+    color: white;
+}
+.mine h2{
+    margin-left: 40px;
+}
+.mine:hover{
+    transform: translateY(-10px);
+    background: rgb(209,199,199);
+}
+.pro{
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 15px;
+    margin-left: 400px;
+    margin-right: 400px;
+    cursor: pointer;
+    font-size: 17px;
+    box-shadow: 5px 3px 6px;
+    transition: 0.3s;
+    background: transparent;
+    backdrop-filter: blur(25px);
+    color: white;
+}
+
+.pro h3{
+    margin-left: 40px;
+}
+
+.pro:hover{
+    transform: translateY(-10px);
+    background: rgb(209,199,199);
+}
+.centre{
+    font-size: 17px;
+    margin-top: 50px;
+    border-radius: 15px;
+    padding: 20px;
+    margin-right: 400px;
+    margin-left: 400px;
+    box-shadow: 5px 3px 6px;
+    transition: 0.3s;
+    cursor: pointer;
+    background: transparent;
+    backdrop-filter: blur(25px);
+    color: white;
+}
+.centre:hover{
+    transform: translateY(-10px);
+    background: rgb(209,199,199);
+}
+.centre h4{
+    margin-left: 40px;
+}
